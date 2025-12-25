@@ -19,6 +19,8 @@ public class HandlingCalenders {
 		
 		String [] deldate= {month,date,year};
 		
+		System.out.println("Handeled character");
+		System.out.println("Handeled ");
 		
 		
 		// TODO Auto-generated method stub

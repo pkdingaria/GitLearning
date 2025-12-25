@@ -16,8 +16,10 @@ public class dynamicDropdown {
 		driver.findElement(By.xpath("//div[text()='Indore']")).click();
 		driver.findElement(By.xpath("(//div[text()='Amritsar'])[1]")).click();
 		Thread.sleep(1000);
+		System.out.println("Done");
 		driver.close();
 	
+		
 	}
 
 }
